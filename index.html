@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aventura: A Cidade Perdida</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="caixa-principal">
+    <header class="topo">
+      <span class="etiqueta">UMA AVENTURA INTERATIVA</span>
+      <h1>A Cidade Perdida</h1>
+      <p class="subtitulo">Escolha seus caminhos e descubra o segredo da carta antiga.</p>
+    </header>
+
+    <img id="imagem-cena" class="imagem-cena" src="imagens/biblioteca.svg"
+         alt="Uma biblioteca antiga com uma carta misteriosa">
+
+    <section id="aventura" aria-live="polite">
+      <div class="passo ativo" id="passo-0">
+        <h2>Uma carta misteriosa</h2>
+        <p>Um dia desses, dentro de um livro da biblioteca da escola, descobri uma carta antiga sobre uma cidade perdida, escondida por riquezas e belezas naturais. A autora deixou algumas pistas para encontrar essa cidade. Decidi seguir as pistas!</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-1">Começar no Rio de Janeiro</button>
+          <button class="btn-proximo" data-proximo="passo-2">Começar em Pernambuco</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-1">
+        <h2>Rio de Janeiro</h2>
+        <p>Você começa sua jornada no Rio de Janeiro, subindo o Pico da Tijuca ao amanhecer para encontrar a primeira pista.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-3">Procurar a pista no topo do pico</button>
+          <button class="btn-proximo" data-proximo="passo-4">Desistir e voltar para casa</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-2">
+        <h2>Pernambuco</h2>
+        <p>Em Pernambuco, você encontra uma anotação escondida em um antigo mapa. Ela indica que a próxima pista está ligada a uma paisagem natural.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-5">Seguir a pista do mapa</button>
+          <button class="btn-proximo" data-proximo="passo-4">Voltar para casa</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-3">
+        <h2>A primeira pista</h2>
+        <p>No alto do pico, você encontra um símbolo gravado em uma pedra: uma árvore ao lado de um rio. A carta parece indicar uma floresta.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-6">Procurar a floresta</button>
+          <button class="btn-proximo" data-proximo="passo-5">Comparar a pista com o mapa</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-4">
+        <h2>Fim da jornada</h2>
+        <p>Você decide encerrar a aventura por enquanto. A carta continua guardada, esperando alguém que queira desvendar seu mistério.</p>
+        <div class="botoes">
+          <button class="btn-reiniciar">Começar novamente</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-5">
+        <h2>O mapa antigo</h2>
+        <p>Ao comparar as anotações, você percebe que os caminhos apontam para a mesma região: uma floresta atravessada por um rio.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-6">Viajar até a floresta</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-6">
+        <h2>A floresta</h2>
+        <p>Entre as árvores, você encontra marcas que parecem formar uma trilha. O som de água corrente vem de dois caminhos diferentes.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-7">Seguir o som do rio</button>
+          <button class="btn-proximo" data-proximo="passo-8">Seguir as marcas nas árvores</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-7">
+        <h2>O rio escondido</h2>
+        <p>Na margem do rio, você encontra uma pequena caixa com um desenho igual ao símbolo da carta.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-9">Abrir a caixa</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-8">
+        <h2>A trilha das árvores</h2>
+        <p>As marcas levam até uma pedra com uma seta. Ela aponta para o rio, confirmando que você está no caminho certo.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-7">Ir até o rio</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-9">
+        <h2>A última indicação</h2>
+        <p>Dentro da caixa há um pedaço de mapa. Nele aparece uma montanha e, atrás dela, o desenho de um portal.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-10">Subir a montanha</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-10">
+        <h2>O portal de pedra</h2>
+        <p>Depois de atravessar a montanha, você encontra um grande portal coberto por plantas. O símbolo da carta está gravado no centro.</p>
+        <div class="botoes">
+          <button class="btn-proximo" data-proximo="passo-11">Entrar pela passagem</button>
+        </div>
+      </div>
+
+      <div class="passo" id="passo-11">
+        <h2>A cidade perdida!</h2>
+        <p>Você finalmente encontra a cidade descrita na carta: um lugar cercado por natureza e construções antigas. Sua curiosidade levou você até o fim da aventura!</p>
+        <div class="botoes">
+          <button class="btn-reiniciar">Jogar novamente</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Projeto educativo • HTML + CSS + JavaScript</span>
+    </footer>
+  </main>
+</body>
+</html>

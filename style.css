@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap');
+
+:root {
+  --verde-escuro: #1d4221;
+  --verde: #649712;
+  --verde-claro: #a8d477;
+  --texto: #f4f7ee;
+  --painel: rgba(10, 28, 17, 0.88);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #315b31, var(--verde-escuro) 62%);
+  color: var(--texto);
+  font-family: "Bai Jamjuree", sans-serif;
+}
+
+.caixa-principal {
+  width: min(760px, 100%);
+  padding: 28px;
+  border: 1px solid rgba(168, 212, 119, 0.35);
+  border-radius: 20px;
+  background: var(--painel);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.3);
+}
+
+.topo { text-align: center; }
+.etiqueta {
+  color: var(--verde-claro);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+h1 { margin: 8px 0; font-size: clamp(2rem, 7vw, 3.2rem); }
+.subtitulo { margin: 0 0 22px; color: #d4e3ce; }
+
+.imagem-cena {
+  display: block;
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  background: #29452b;
+}
+
+.passo { display: none; }
+.passo.ativo { display: block; animation: aparecer 0.35s ease; }
+.passo h2 { color: var(--verde-claro); margin: 0 0 10px; }
+.passo p { line-height: 1.75; margin: 0 0 20px; }
+
+.botoes { display: flex; flex-wrap: wrap; gap: 12px; }
+button {
+  flex: 1 1 210px;
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--verde);
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+button:hover { background: #79ad24; transform: translateY(-2px); }
+button:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+
+footer {
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.14);
+  text-align: center;
+  color: #b8cbb3;
+  font-size: 0.8rem;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 480px) {
+  .caixa-principal { padding: 20px 16px; }
+  .imagem-cena { max-height: 180px; }
+  button { flex-basis: 100%; }
+}
